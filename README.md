@@ -115,16 +115,6 @@ A modern responsive portfolio website showcasing my projects, technical skills, 
 
 ---
 
-# 📈 Contribution Graph
-
-<p align="left">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sathiyasiva-c-r&theme=tokyo-night&hide_border=true"/>
-
-</p>
-
----
-
 # 🎯 Goals for 2026
 
 - [ ] Build 15+ High Quality GitHub Repositories
