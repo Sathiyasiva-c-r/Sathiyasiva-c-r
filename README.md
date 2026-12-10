@@ -105,25 +105,6 @@ A modern responsive portfolio website showcasing my projects, technical skills, 
 
 ---
 
-
-# 🎯 Goals for 2026
-
-- [ ] Build 15+ High Quality GitHub Repositories
-
-- [ ] Contribute to Open Source Projects
-
-- [ ] Master Embedded Systems Development
-
-- [ ] Learn Embedded Linux
-
-- [ ] Improve Data Structures & Algorithms
-
-- [ ] Develop AI & IoT Solutions
-
-- [ ] Secure an Internship in Embedded Systems / IoT / Software Development
-
----
-
 # 🌐 Connect With Me
 
 <p align="left">
