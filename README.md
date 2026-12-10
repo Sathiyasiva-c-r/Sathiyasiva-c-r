@@ -105,15 +105,6 @@ A modern responsive portfolio website showcasing my projects, technical skills, 
 
 ---
 
-# 🔥 GitHub Streak
-
-<p align="left">
-
-<img src="https://streak-stats.demolab.com?user=Sathiyasiva-c-r&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
 
 # 🎯 Goals for 2026
 
@@ -153,15 +144,6 @@ A modern responsive portfolio website showcasing my projects, technical skills, 
 
 ---
 
-# 📊 Profile Views
-
-<p align="left">
-
-<img src="https://komarev.com/ghpvc/?username=Sathiyasiva-c-r&label=Profile%20Views&color=0e75b6&style=flat"/>
-
-</p>
-
----
 
 # 💬 Favorite Quote
 
